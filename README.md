@@ -101,3 +101,9 @@ Il certificato `SanitelCF.cer` incluso **scade il 23/01/2027**. Quando il Sistem
 
 ## Licenza
 [MIT](LICENSE)
+
+## Crediti
+
+- **jack-t5** — ideazione e sviluppo
+- **GitHub Copilot** — sviluppo assistito
+- **Claude** — sviluppo assistito
