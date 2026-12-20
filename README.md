@@ -4,6 +4,8 @@
 
 **Invio TS** è un'app gratuita per macOS dedicata agli **psicologi italiani** e agli altri professionisti sanitari che devono inviare le spese sanitarie al **Sistema Tessera Sanitaria** ai fini del **730 precompilato**.
 
+L'app è stata realizzata da **Twenty5 Srl** ed è attualmente in fase di sistemazione e sviluppo. Le funzionalità principali sono già operative e funzionano bene, mentre l'interfaccia grafica è ancora semplice e non completamente rifinita: migliorie estetiche e d'usabilità sono in arrivo.
+
 Importa le fatture elettroniche FatturaPA, i report dei programmi di fatturazione, i PDF e i modelli Excel per le fatture cartacee, prepara il tracciato ufficiale e invia i dati al sistema **Tessera Sanitaria – 730** in modo diretto. Include controlli sulle fatture, sulla privacy e sull'opposizione del paziente, oltre alla gestione dell'esito e della ricevuta.
 
 Legge le fatture che esporti dal tuo programma di fatturazione elettronica:
@@ -106,6 +108,7 @@ Il certificato `SanitelCF.cer` incluso **scade il 23/01/2027**. Quando il Sistem
 
 ## Crediti
 
+- **Twenty5 Srl** — sviluppo del progetto
 - **jack-t5** — ideazione e sviluppo
 - **GitHub Copilot** — sviluppo assistito
 - **Claude** — sviluppo assistito
