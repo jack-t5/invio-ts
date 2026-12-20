@@ -1,0 +1,25 @@
+# ambienti e build
+.venv*/
+__pycache__/
+*.pyc
+.pytest_cache/
+build/
+dist/
+*.spec
+
+# dati generati dai test (si ricreano da soli)
+test_data/
+
+# documentazione ufficiale scaricata a mano (vedi README)
+specifiche/
+
+# MAI fatture vere nel repository
+*.p7m
+Fatture*/
+fatture*/
+*.xml
+!invio_ts/risorse/*.xsd
+
+# impostazioni locali
+.claude/
+.DS_Store

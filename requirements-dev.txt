@@ -1,0 +1,5 @@
+-r requirements.txt
+pytest>=8.0
+reportlab>=4.0              # solo per generare i PDF finti dei test
+pyinstaller>=6.0            # per costruire l'app macOS
+pyobjc-framework-Quartz>=10 ; sys_platform == "darwin"   # solo per tools/crea_icona.py

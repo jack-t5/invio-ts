@@ -1,0 +1,38 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+
+permissions:
+  contents: write
+
+jobs:
+  test:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install -r requirements-dev.txt
+      - run: python -m pytest -q
+
+  app:
+    # su un tag vX.Y.Z costruisce l'app e la allega alla Release
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: test
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install -r requirements-dev.txt
+      - run: PYTHON=python ./build_app.sh
+      - run: cd dist && ditto -c -k --keepParent "Invio TS.app" "Invio-TS-macOS.zip"
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: dist/Invio-TS-macOS.zip
